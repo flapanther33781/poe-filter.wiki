@@ -6,18 +6,19 @@ Basically it goes from darkest to lightest, but the easiest way to remember it i
 
 The minimap icons are as follows:
 
-* ##### Diamond ---- All T1 drops
-* ##### Hexagon ---- Currency, Splinters
-* ##### Pentagon --- League Items, Maps, Scarabs
-* ##### Star ------- T2 & T3 Uniques
-* ##### Cross ------ All other Uniques
-* ##### Kite ------- Veiled, Enchanted, Synthesized, Fractured, Influenced items
-* ##### Square ----- Prophecies, Cards, Oils, Essences, Fossils, Incubators, etc.
-* ##### Triangle --- Rare Gear, Rare Jewels
-* ##### Circle ----- Gems, Flasks
-* ##### Rain ------- Use this for user overrides (crafting, recepies, etc)
+Diamond ---- All T1 drops    
+Hexagon ---- Currency, Splinters    
+Pentagon --- League Items, Maps, Scarabs    
+Star ------- T2 & T3 Uniques    
+Cross ------ All other Uniques    
+Kite ------- Veiled, Enchanted, Synthesized, Fractured, Influenced items    
+Square ----- Prophecies, Cards, Oils, Essences, Fossils, Incubators, etc.    
+Triangle --- All other Rare Gear, Rare Jewels    
+Circle ----- Gems, Flasks    
+Raindrop --- Use this for user overrides (crafting, recepies, etc)
 
-Aside from Diamond and Rain, more sides = more important, but color's still more important than the icon. (An item with a Green Circle is worth more than one with a Red Pentagon, etc.)
+Aside from Diamond and Rain, more sides = more important, but color's still more important than the icon.    
+(An item with a Green Circle is worth more than one with a Red Pentagon, etc.)
 
 ## How do we interpret the filter file names?
 
@@ -25,13 +26,13 @@ Here's the legend:
 
 3.15-A-B-C-D-E-F-GG-HH
 
-A - League: 0 = Standard SC, 1 = league SC
-B - Filter strictness: 1-9 mean 1-9, 0 means 10.
-C - Show grey items: 1 = True, 0 = False
-D - Show Normal/Magic 6S items: 1 = True, 0 = False
-E - Show Normal/Magic 5S items: 1 = True, 0 = False
-F - Add +4 to all tiers: 1 = True, 0 = False
-GG - Non-influenced/synthesized/etc Rare ilvl cutoff
+A - League: 0 = Standard SC, 1 = league SC    
+B - Filter strictness: 1-9 means 1-9, 0 means 10.    
+C - Show gray items: 1 = True, 0 = False    
+D - Show Normal/Magic 6S items: 1 = True, 0 = False    
+E - Show Normal/Magic 5S items: 1 = True, 0 = False    
+F - Add +4 to all tiers: 1 = True, 0 = False    
+GG - Non-influenced/synthesized/etc Rare ilvl cutoff    
 HH - Unique item breakpoint
 
 So, for example, a filter named: 3.15-1-8-1-0-0-0-76-10
