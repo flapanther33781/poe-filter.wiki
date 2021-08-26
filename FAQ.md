@@ -1,18 +1,22 @@
 ## How do we interpret the colors and map icons of the items?
 
 The color order is: Brown > Red > Orange > Yellow > Green > Blue > Purple > Cyan > Pink > White
+
 Basically it goes from darkest to lightest, but the easiest way to remember it is to just follow the the rainbow.  Red through Purple are in the same order as in the rainbow.  Then you just need to know that brown is below red, and above purple are cyan, pink, and white.  
+
 The minimap icons are as follows:
-##### Diamond ---- All T1 drops
-##### Hexagon ---- Currency, Splinters
-##### Pentagon --- League Items, Maps, Scarabs
-##### Star ------- T2 & T3 Uniques
-##### Cross ------ All other Uniques
-##### Kite ------- Veiled, Enchanted, Synthesized, Fractured, Influenced items
-##### Square ----- Prophecies, Cards, Oils, Essences, Fossils, Incubators, etc.
-##### Triangle --- Rare Gear, Rare Jewels
-##### Circle ----- Gems, Flasks
-##### Rain ------- Use this for user overrides (crafting, recepies, etc)
+
+* ##### Diamond ---- All T1 drops
+* ##### Hexagon ---- Currency, Splinters
+* ##### Pentagon --- League Items, Maps, Scarabs
+* ##### Star ------- T2 & T3 Uniques
+* ##### Cross ------ All other Uniques
+* ##### Kite ------- Veiled, Enchanted, Synthesized, Fractured, Influenced items
+* ##### Square ----- Prophecies, Cards, Oils, Essences, Fossils, Incubators, etc.
+* ##### Triangle --- Rare Gear, Rare Jewels
+* ##### Circle ----- Gems, Flasks
+* ##### Rain ------- Use this for user overrides (crafting, recepies, etc)
+
 Aside from Diamond and Rain, more sides = more important, but color's still more important than the icon. (An item with a Green Circle is worth more than one with a Red Pentagon, etc.)
 
 ## How do we interpret the filter file names?
